@@ -1,0 +1,25 @@
+{
+  "episodes": 400,
+  "accuracy_excluding_reviews": 0.9918,
+  "expert_review_rate": 0.08,
+  "forged_as_authentic_rate": 0.0075,
+  "average_reward": 5.2295,
+  "average_steps": 10.59,
+  "action_counts": {
+    "orient_head_camera": 400,
+    "move_arm_to_label": 400,
+    "position_arm_magnifier": 400,
+    "adjust_raking_light": 400,
+    "inspect_metadata": 400,
+    "inspect_material": 351,
+    "inspect_date": 273,
+    "inspect_culture": 344,
+    "inspect_signature": 400,
+    "inspect_surface_aging": 21,
+    "compare_reference": 303,
+    "run_lab_test": 144,
+    "decide_authentic": 236,
+    "decide_forged": 132,
+    "request_expert_review": 32
+  }
+}
